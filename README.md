@@ -1,4 +1,4 @@
-# EEG seizure early warning (work in progress)
+# EEG seizure early warning
 
 Small seizure signs, like facial twitches or blinking, are easy to miss. My goal is a wearable that watches brain activity, warns before a seizure and alerts family members.
 
