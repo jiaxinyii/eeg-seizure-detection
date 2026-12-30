@@ -1,0 +1,8 @@
+# EEG data is large and comes from PhysioNet, so it stays out of the repo
+*.edf
+*.seizures
+physionet.org/
+
+__pycache__/
+.venv/
+.DS_Store
